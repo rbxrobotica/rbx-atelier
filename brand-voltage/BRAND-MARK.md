@@ -1,6 +1,6 @@
 # Marca Merovelis
 
-**Situação:** oficial, adotada em 8 de novembro de 2026. Em 11 de novembro de 2026 a casa passou a se chamar Merovelis Systems. A marca não mudou: mudou o nome escrito ao lado dela.
+**Situação:** marca geométrica oficial, adotada em 8 de novembro de 2026. A casa chamou-se RBX Systems até 11 de novembro de 2026, depois Merovelis Systems. Em 27 de dezembro de 2026 o owner informou que a casa passa a se chamar **Merovelis AI**. A marca geométrica não mudou; os lockups textuais existentes ainda trazem o descritor `Systems` da geração anterior e precisam de nova produção para `Merovelis AI`.
 **Origem:** estudo de marca feito no design system da casa no Claude Design, que na época se chamava RBX Design System, com três direções comparadas a marcas vizinhas na Suíça, no Brasil e no setor. A direção escolhida pelo fundador foi a B2, asset `Logos/marca-rbx-b2.svg` daquele sistema. Este repositório é a cópia pública de referência: o traçado aqui, no asset de origem e no site é o mesmo. Substitui o disco com três cortes diagonais, que colidia na estrutura com a marca do Linear e virava listra a 16px.
 
 ## A marca
@@ -27,18 +27,20 @@ Em tinta única de impressão ou gravação, use a cor de texto principal do tem
 
 ## Wordmark
 
-O wordmark é composto em tipografia ao lado da marca. Ele não é desenhado: "Merovelis" e "Systems" são texto. O nome é escrito em caixa alta e baixa, "Merovelis", nunca todo em maiúsculas.
+**Atualização de 2026-12-27:** o nome atual da casa é **Merovelis AI**. Os lockups descritos nesta seção são a geração anterior, com o descritor `SYSTEMS`, preservada nos arquivos existentes até a produção dos lockups `Merovelis AI`. Não usar `SYSTEMS` em copy nova.
+
+O wordmark é composto em tipografia ao lado da marca. Ele não é desenhado: "Merovelis" e o descritor são texto. O nome é escrito em caixa alta e baixa, "Merovelis", nunca todo em maiúsculas.
 
 | Lockup | Composição | Uso |
 |---|---|---|
 | Empilhado, o padrão | Marca à esquerda. À direita, "Merovelis" em Archivo 700 com largura 125% e espaçamento -0.02em, sobre "SYSTEMS" em JetBrains Mono 500, caixa alta, espaçamento 0.2em. Alinhados à esquerda, com a marca centralizada na altura do bloco de texto e 12px entre marca e texto. | Header em desktop: marca 28px, Merovelis 17px, SYSTEMS 9px |
 | Compacto | Marca e "Merovelis", sem SYSTEMS. | Header em mobile: marca 24px, Merovelis 16px |
-| Só a marca | A marca sozinha, com o nome "Merovelis Systems" no rótulo acessível. | Header em telas de até 363px de largura, o que inclui os celulares de 360px |
+| Só a marca | A marca sozinha, com o nome "Merovelis AI" no rótulo acessível. | Header em telas de até 363px de largura, o que inclui os celulares de 360px |
 | Horizontal | Marca, "Merovelis" em Archivo 700 com largura 125% e "Systems" em Inter 300 na cor `fg-1`, na mesma linha e no mesmo corpo de 17px, os três centralizados na altura. | Rodapé, documentos, assinaturas. No rodapé do site a marca tem 24px |
 
 No header de celular, o lockup compacto precisa de 364px de tela para manter 12px livres até os controles. Abaixo disso o header mostra só a marca. A anatomia do header não muda.
 
-O descritor da casa é `Systems`. O descritor `Holding` é reservado e não é usado antes de essa entidade existir.
+O descritor dos lockups existentes é `Systems`; o nome atual da casa é `Merovelis AI` e novos lockups devem usar `AI`. O descritor `Holding` é reservado e não é usado antes de essa entidade existir.
 
 Em fundo claro, a marca usa a tinta `#0F8F8F`, o nome usa o `fg-0` do tema claro, `#20201C`, e o descritor usa o `fg-2` do tema claro, `#666056`. O tema claro está em `TEMA-CLARO.md`.
 

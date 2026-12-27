@@ -1,6 +1,6 @@
 # Satwake · Brand and Design System
 
-Satwake é o nome público do produto antes chamado Briefing BTC: a leitura diária do mercado de Futuros BTC/USDT da Merovelis Systems.
+Satwake é o nome público do produto antes chamado Briefing BTC: a leitura diária do mercado de Futuros BTC/USDT da Merovelis AI.
 
 - **Status:** v0.1.0, proposta para revisão do owner, 2026-09-24.
 - **Canvas de design (Claude Design):** https://claude.ai/artifact/WZDWeNUrovcJkFVKUbzbZW, com brand system, tokens e componentes, landing desktop e mobile, estados do checkout, modelo de campanhas, anúncios e especificação.

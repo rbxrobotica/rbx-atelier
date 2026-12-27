@@ -2,21 +2,22 @@
 
 **Version:** 0.1
 **Date:** 2026-08-12
+**Revision:** 2026-12-27 (owner direction: house name Merovelis AI; published content in English)
 **Status:** Approved direction
 **Source of truth:** This file (`rbx-atelier/brand-voice/rbx-voice-system.md`).
 **Companion:** `brand-voltage/` in this repository (visual identity). Voltage defines how Merovelis looks; Voice defines how Merovelis sounds.
-**Agent wiring:** skill `rbx-voice-system` in the Merovelis agent operating layer repository, referenced from its operating rules.
+**Agent wiring:** skill `rbx-voice-system` in the Merovelis AI agent operating layer repository, referenced from its operating rules.
 **Precedence:** safety, truthfulness, evidence, legal and compliance text, and repository technical conventions override voice rules. Voice never changes meaning, never removes stated uncertainty, and never invents certainty. Product design systems in this repository may define semantic glyph exceptions for data displays; those rules win inside their product surfaces.
 
 ---
 
 ## Summary
 
-One writing system for Merovelis Systems and all products (Robson, TruthMetal, Strategos, Briefing BTC, agents, docs, marketing). Modeled on the Swiss institutional register ("zurich-coded"): fact-first, enumerated, one superlative per piece, governance visible, restraint as authority.
+One writing system for Merovelis AI and all products (Robson, TruthMetal, Strategos, Briefing BTC, agents, docs, marketing). Modeled on the Swiss institutional register ("zurich-coded"): fact-first, enumerated, one superlative per piece, governance visible, restraint as authority.
 
 Scope model, borrowed from design systems:
 
-- **Principles are universal.** They apply to every word Merovelis publishes or a Merovelis agent emits: marketing, docs, UI copy, briefings, commit messages, reports.
+- **Principles are universal.** They apply to every word Merovelis AI publishes or a Merovelis AI agent emits: marketing, docs, UI copy, briefings, commit messages, reports.
 - **Ornaments are register-specific.** The aphorism, the superlative, the CTA, and the legal footer are components. Each register declares which components it may use.
 
 A doc page never gets an aphorism. A LinkedIn post never gets two CTAs. The grammar underneath is identical.
@@ -52,6 +53,7 @@ Tokens are defaults per register, not absolutes; the stated exceptions are part 
 | Arrow glyphs | Forbidden in prose, UI labels, reports (org policy). Semantic data glyphs in product tables (Robson) and diagrams are exempt |
 | Emoji | Forbidden in external copy; tolerated only in internal chat |
 | Numbers | Exact. Never "several", "many", "vários", "diversos" when a number exists |
+| Published language | English (`en`) in every channel and surface. Internal docs, commits, issues and chat may keep the repository working language |
 | Hedging | Forbidden as tone ("should work", "deve funcionar"). Uncertainty is stated as fact with its verification path |
 
 ### Banned vocabulary (external copy)
@@ -62,15 +64,16 @@ revolutionary, disruptive, game-changing, cutting-edge, seamless, powerful, supe
 
 ## Naming
 
-1. **House name.** Merovelis Systems. In running text, "Merovelis Systems" on first mention and "Merovelis" after it.
-2. **Spelling.** `Merovelis`: no accent and no hyphen, in every language. Never "Merovélis".
-3. **Pronunciation.** One pronunciation for every audience: me-ro-VÉ-lis. English respelling: meh-roh-VEL-iss. It is given once, in spoken scripts and press material, and never printed beside the logo.
-4. **Brand and legal name are different things.** The brand, the logo and the trade name are Merovelis Systems. The legal name is Merovelis Sistemas Ltda. It appears only as legal text: footers, contracts, proposals. It never becomes a logo, a headline or a signature.
-5. **One logo.** The mark, the word Merovelis and the descriptor Systems, in every country and language. There is no "Merovelis Sistemas" logo and no translated descriptor.
-6. **Descriptors.** `Systems` is the descriptor of the house. `Holding` is reserved for the future Swiss holding and is not used before that entity exists. `Labs` may label an experimental product when the owner asks for it; it never replaces `Systems`.
-7. **Legal footer.** The governance footer of external pieces carries: `Merovelis Sistemas Ltda., São Paulo, Brasil, CNPJ [a preencher]`. For a product: `<Product> é marca da Merovelis Sistemas Ltda., São Paulo, Brasil, CNPJ [a preencher]`.
+1. **House name.** Merovelis AI. In running text, "Merovelis AI" on first mention and "Merovelis" after it.
+2. **Spelling.** `Merovelis AI`: `Merovelis` has no accent and no hyphen, and `AI` is uppercase, in every language. Never "Merovélis", "RBX Systems" or "Merovelis Systems" as a current name.
+3. **Pronunciation.** One pronunciation for every audience: me-ro-VÉ-lis A-I. English respelling: meh-roh-VEL-iss ay-eye. It is given once, in spoken scripts and press material, and never printed beside the logo.
+4. **Brand and legal name are different things.** The brand, the logo and the trade name are Merovelis AI. The legal name remains Merovelis Sistemas Ltda. until the owner confirms a corporate-name change. It appears only as legal text: footers, contracts, proposals. It never becomes a logo, a headline or a signature.
+5. **One logo.** The mark, the word Merovelis and the descriptor AI, in every country and language. There is no "Merovelis AI Sistemas" logo and no translated descriptor. Written lockups in this repository that still carry the prior `Systems` descriptor are legacy assets pending replacement.
+6. **Descriptors.** `AI` is part of the house name. Do not reintroduce `Systems` as a descriptor in new copy. `Holding` is reserved for the future Swiss holding and is not used before that entity exists. `Labs` may label an experimental product when the owner asks for it; it never replaces `Merovelis AI`.
+7. **Legal footer.** The governance footer of external English pieces carries: `Merovelis Sistemas Ltda., São Paulo, Brazil, CNPJ [to be completed]`. For a product: `<Product> is a trademark of Merovelis Sistemas Ltda., São Paulo, Brazil, CNPJ [to be completed]`. Legal wording confirmed by counsel overrides this template verbatim.
 8. **Origin.** No piece states or implies Swiss origin until a Swiss entity exists: no "Swiss", no "based in Zug", no Swiss cross. "Zurich-coded" names a writing register and stays internal vocabulary.
-9. **Internal identifiers keep the old name.** Repository names, the `rbx-` prefix, token and class names and accepted records are not renamed. In prose an identifier is written as code, which marks it as the name of a thing and not of the house.
+9. **Internal identifiers keep the old name.** Repository names, the `rbx-` prefix, the stable doctrine slug `rbx_systems`, token and class names and accepted records are not renamed. In prose an identifier is written as code, which marks it as the name of a thing and not of the house. `RBX`, `RBX Systems` and `Merovelis Systems` appear only as historical names or identifiers, never as the current brand in published copy.
+10. **Published language.** All published content is in English (`en`) in every channel. Internal docs, commits, issues and chat may keep the repository working language.
 
 ---
 
@@ -92,18 +95,18 @@ Select the register by DESTINATION (R1..R5, R7). R6 is not a destination: it is 
 
 **R1 Institutional (illustrative structure, not publishable as-is):** every claim below must pass the review checklist against real evidence, the `[link]` must resolve, and the legal page must be live before external use.
 
-> Merovelis Systems opera sistemas autônomos de negociação e infraestrutura soberana de execução. Operamos através de três camadas: Execução (Robson), Governança (Thalamus) e Distribuição (Merovelis). Cada decisão de capital é registrada e auditável.
+> Merovelis AI operates autonomous trading systems and sovereign execution infrastructure. We operate through three layers: Execution (Robson), Governance (Thalamus), and Distribution (Merovelis). Every capital decision is recorded and auditable.
 >
-> Sistemas confiáveis não nascem de pressa. Nascem de invariantes.
+> Reliable systems are not born from haste. They are born from invariants.
 >
-> Conheça o Briefing BTC: [link]
+> Discover Briefing BTC: [link]
 >
-> Merovelis Systems opera sob política de acesso governado. rbxsystems.ch/legal
+> Merovelis AI operates under a governed access policy. rbxsystems.ch/legal
 
 **R3 Product UI:**
 
-- Bad: "Oops! Algo deu errado :("
-- Good: "Falha ao carregar posições. A API não respondeu em 5s. Tentar novamente."
+- Bad: "Oops! Something went wrong :("
+- Good: "Failed to load positions. The API did not respond within 5s. Try again."
 
 **R4 Documentation:**
 
@@ -113,7 +116,7 @@ Select the register by DESTINATION (R1..R5, R7). R6 is not a destination: it is 
 **R6 overlay on R7 (pull request body; provenance recorded in the delivery metadata):**
 
 - Bad: "I made some improvements and everything should work now!"
-- Good: "Deploy concluído. 3 arquivos alterados, 12 testes passam, smoke test em prod retorna 200."
+- Good: "Deployment complete. 3 files changed, 12 tests pass, production smoke test returns 200."
 
 ---
 
@@ -139,7 +142,7 @@ Select the register by DESTINATION (R1..R5, R7). R6 is not a destination: it is 
    grep -niE 'revolutionar|revolucion|disrupt|game[- ]chang|cutting[- ]edge|seamless|powerful|supercharge|unlock|10x|world[- ]class|effortless|poderoso|sem esforço' <file>
    ```
    The second grep needs GNU grep (`-P`) and sweeps emoji plus the Unicode arrow blocks. The greps cover glyphs and banned vocabulary only. Hits inside quoted bad examples and regex literals are expected; judge hits in real copy. Superlative, CTA, aphorism, and question budgets are semantic checks done by reading. A versioned Markdown-aware linter with fixtures is the v0.2 roadmap item; until it exists, enforcement is grep plus checklist.
-2. **Review checklist** (5 items): one superlative max; ends in governance (R1/R2); zero exclamation; one CTA max; every claim has a number or mechanism.
+2. **Review checklist** (7 items): published copy uses the house name Merovelis AI; published copy is in English; one superlative max; ends in governance (R1/R2); zero exclamation; one CTA max; every claim has a number or mechanism.
 3. **Agent wiring:** skill `rbx-voice-system` in the agent operating layer repository, loaded by any agent producing external copy, docs, or reports; referenced by the marketing content production workflow.
 4. **CI (optional, later):** run the lint grep on frontend content and marketing repos.
 
@@ -148,6 +151,9 @@ Select the register by DESTINATION (R1..R5, R7). R6 is not a destination: it is 
 ## Open gaps
 
 - The R1 governance footer depends on the `/legal` page being live on rbxsystems.ch; tracked in `rbx-systems-frontend` PR #69.
+- Written lockups and SVG wordmarks in `rbx-atelier/brand-voltage/` still carry the prior `Systems` descriptor and need a design update for `Merovelis AI`.
+- The Portuguese assisted LinkedIn draft in `rbx-public-presence/docs/operations/assisted-linkedin-pilot/` is legacy and not publishable under the English-only policy; it requires an English derivation from the English Journal source.
+- The legal name remains `Merovelis Sistemas Ltda.` until the owner confirms a corporate-name change; the CNPJ placeholder is still open.
 
 ---
 

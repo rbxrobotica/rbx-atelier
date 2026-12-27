@@ -1,6 +1,6 @@
 ---
 name: eden-system-creator-design
-description: Use this skill to generate well-branded interfaces and assets for Éden System Creator (Merovelis Systems' agentic system-creation platform), either for production or throwaway prototypes/mocks. Contains the design tokens, the editorial voice, the brand assets, the iconography rules, and a full product UI kit for Dashboard, Agent Council, Create Mission, Artifact Review, Governance & Audit and System Map. Dark-first, Zurich-coded, institutional. Built on the accepted Voltage brand system.
+description: Use this skill to generate well-branded interfaces and assets for Éden System Creator (Merovelis AI' agentic system-creation platform), either for production or throwaway prototypes/mocks. Contains the design tokens, the editorial voice, the brand assets, the iconography rules, and a full product UI kit for Dashboard, Agent Council, Create Mission, Artifact Review, Governance & Audit and System Map. Dark-first, Zurich-coded, institutional. Built on the accepted Voltage brand system.
 user-invocable: true
 ---
 

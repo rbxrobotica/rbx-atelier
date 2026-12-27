@@ -13,7 +13,7 @@ rbx-atelier/
 ├── brand-voltage/              ← Identidade Visual Merovelis (source of truth)
 ├── brand-voice/                ← Sistema de Escrita Merovelis (source of truth)
 ├── design-systems/             ← Design Systems por produto
-│   ├── rbx-systems/            ← Merovelis Systems (institucional / site)
+│   ├── rbx-systems/            ← Merovelis AI (institucional / site)
 │   ├── rbx-design-system/      ← Robson (trading / execução e risco)
 │   ├── eden-system-creator/    ← Éden System Creator
 │   ├── strategos/              ← Strategos (situation room)
@@ -39,7 +39,7 @@ Source of truth para a identidade visual da Merovelis: marca, wordmarks, cores e
 | `TEMA-CLARO.md` | O tema claro em marfim com ciano: tokens, regras de uso e contraste |
 | `marks/` | A marca: `merovelis-mark.svg` (fundos escuros), `merovelis-mark-on-light.svg`, `merovelis-mark-tile.svg` (favicon, avatar) e `merovelis-app-icon.svg` |
 | `marks/archive/` | Marcas aposentadas, só para registro. Não usar |
-| `wordmarks/` | Lockups textuais. Os arquivos `merovelis-wordmark-*` trazem o nome novo, com os descritores Systems e Holding, em versão horizontal e empilhada. Os arquivos `rbx-wordmark-*` trazem o nome anterior e ficam até os sites trocarem de nome |
+| `wordmarks/` | Lockups textuais. Os arquivos `merovelis-wordmark-*` ainda trazem o descritor `Systems` da geração anterior e ficam como legado até a produção dos lockups `Merovelis AI`. Os arquivos `rbx-wordmark-*` trazem o nome ainda anterior e ficam até os sites trocarem de nome |
 | `preview/voltage-preview.html` | Amostra visual da marca |
 
 ---
@@ -60,7 +60,7 @@ Wiring para agentes: skill `rbx-voice-system` no repositório `rbx-agent-layer`.
 
 ## 3. Design Systems por produto
 
-### `design-systems/rbx-systems/` — Merovelis Systems
+### `design-systems/rbx-systems/` — Merovelis AI
 Design system institucional, derivado do site `rbxsystems.ch`. Tom **Zurich-coded**: escuro, institucional, engenharia acima de decoração.
 
 - `README.md`: fundamentos visuais e editoriais

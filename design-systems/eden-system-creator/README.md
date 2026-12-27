@@ -2,7 +2,7 @@
 
 > A platform for creating, evolving and governing real systems through agentic orchestration. The interface is sober, dark, precise and institutional. Zurich-coded. Control room over canvas.
 
-Éden System Creator is Merovelis Systems' creation layer: where humans define intent and constraints, and specialized AI agents reason, debate, produce artifacts and prepare systems for production. The user is **the orchestrator** (the maestro). The agents are specialized **musicians**. The platform is **the room, the score, the memory, the rules and the production path**.
+Éden System Creator is Merovelis AI' creation layer: where humans define intent and constraints, and specialized AI agents reason, debate, produce artifacts and prepare systems for production. The user is **the orchestrator** (the maestro). The agents are specialized **musicians**. The platform is **the room, the score, the memory, the rules and the production path**.
 
 This design system encodes the visual and editorial language used across the Éden product surfaces. It builds on the accepted **Voltage** brand system: dark-first, cyan single-accent, Inter + JetBrains Mono, hairline structure, no decoration.
 
