@@ -5,7 +5,7 @@ const Hero = () => (
     <Container>
       <div style={{ display: 'grid', gridTemplateColumns: '1.1fr 1fr', gap: 64, alignItems: 'center' }}>
         <div>
-          <Eyebrow style={{ marginBottom: 24 }}>Merovelis Systems · São Paulo</Eyebrow>
+          <Eyebrow style={{ marginBottom: 24 }}>Merovelis AI · São Paulo</Eyebrow>
           <h1 style={{
             fontSize: 64, fontWeight: 300, lineHeight: 1.05, letterSpacing: '-0.015em',
             color: 'var(--rbx-fg)', margin: 0,

@@ -45,12 +45,12 @@ const STANDALONE_PAGES = [
 ];
 
 // A page title as a crumb: trimmed, and without the site name that CMS titles of service
-// and product pages carry ("LLMOps — Merovelis Systems" reads "LLMOps").
+// and product pages carry ("LLMOps — Merovelis AI" reads "LLMOps").
 const crumbTitle = (title) => {
   if (typeof title !== 'string') return undefined;
   const trimmed = title.trim();
   if (!trimmed) return undefined;
-  return trimmed.replace(/\s+[—–·|-]\s+Merovelis Systems$/, '') || trimmed;
+  return trimmed.replace(/\s+[—–·|-]\s+Merovelis AI$/, '') || trimmed;
 };
 
 // One resolution for the header and the breadcrumb, so the two cannot disagree.
@@ -266,7 +266,7 @@ const TopNav = ({ active = 'home', onNav, leaf, locale = 'en' }) => {
       <style>{CHROME_CSS}</style>
       <header className="rbx-hd-header">
         <div className="rbx-hd-row rbx-hd-brand-row">
-          <a href="#" className="rbx-hd-brand" aria-label="Merovelis Systems" onClick={go('home')}>
+          <a href="#" className="rbx-hd-brand" aria-label="Merovelis AI" onClick={go('home')}>
             <span className="rbx-hd-brand-desktop"><RbxLogo variant="stacked" /></span>
             <span className="rbx-hd-brand-mobile"><RbxLogo variant="compact" /></span>
             <span className="rbx-hd-brand-narrow"><RbxMark size={24} /></span>

@@ -1,4 +1,4 @@
-# Merovelis Systems Design System — SKILL
+# Merovelis AI Design System — SKILL
 
 Operating instructions for any designer or engineer working inside this system. Read this first.
 

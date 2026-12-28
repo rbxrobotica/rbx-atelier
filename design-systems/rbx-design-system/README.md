@@ -1,6 +1,6 @@
 # Robson Design System
 
-Design system for **Merovelis Systems** — software and AI systems for financial and high-reliability environments. Built to reflect the work itself: trading engines, decision platforms, and data validation systems where correctness and clarity are non-negotiable.
+Design system for **Merovelis AI** — software and AI systems for financial and high-reliability environments. Built to reflect the work itself: trading engines, decision platforms, and data validation systems where correctness and clarity are non-negotiable.
 
 Design at Merovelis is **structural, not decorative**. The goal is interfaces that feel stable, predictable, and trustworthy in contexts involving capital and decision-making. Zurich-coded: institutional tone, restrained color, strong typography, high signal-to-noise ratio.
 
